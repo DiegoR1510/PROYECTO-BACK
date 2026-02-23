@@ -150,3 +150,4 @@ class Budget(Base):
 
     users = relationship("User", back_populates="budgets")
     categories = relationship("Category", back_populates="budgets")
+    alerts = relationship("Alert", back_populates="budgets")  # Relacion 1:N con Alert
